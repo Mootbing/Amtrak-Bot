@@ -1,0 +1,6 @@
+2025-08-24 23:31:11,688 - INFO - Starting Amtrak ticket search bot
+2025-08-24 23:31:11,690 - INFO - ====== WebDriver manager ======
+2025-08-24 23:31:18,826 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-24 23:31:18,827 - ERROR - Failed to initialize WebDriver: 'NoneType' object has no attribute 'split'
+2025-08-24 23:31:18,827 - ERROR - Error during bot execution: 'NoneType' object has no attribute 'split'
+2025-08-24 23:31:18,827 - ERROR - Bot execution failed: 'NoneType' object has no attribute 'split'
